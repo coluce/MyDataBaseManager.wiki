@@ -14,4 +14,5 @@ Features:
   * Parâmetros de Query
 
 Tópicos
+
 *[Primeiros passos.](https://github.com/coluce/MyDataBaseManager/wiki/Primeiros-Passos)
