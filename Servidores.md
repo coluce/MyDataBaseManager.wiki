@@ -1,0 +1,1 @@
+Servidores são onde estão os banco de dados cadastrados.
