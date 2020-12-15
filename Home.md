@@ -15,4 +15,4 @@ Features:
 
 Tópicos:
 
-*[Primeiros passos.](https://github.com/coluce/MyDataBaseManager/wiki/Primeiros-Passos)
+[*Primeiros passos.](https://github.com/coluce/MyDataBaseManager/wiki/Primeiros-Passos)
