@@ -1,0 +1,1 @@
+Você pode cadastrar vários templates de arquivos ".ini" e escolher qual deseja usar na hora de definir qual banco está em uso.
