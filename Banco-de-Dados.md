@@ -1,0 +1,1 @@
+Registre seu banco para poder definilo como o banco em uso, fazer backup/restore ou executar uma query nele.
