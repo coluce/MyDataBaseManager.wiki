@@ -1,6 +1,6 @@
 Para começar o uso do aplicativo, você precisa primeiro definir os seguintes itens:
 
-* Definir ao menos um template de arquivo.
+* [Definir um template de arquivo.](https://github.com/coluce/MyDataBaseManager/wiki/Layout-de-Arquivos)
 * Registrar um servidor.
 * Registrar um banco de dados.
 
